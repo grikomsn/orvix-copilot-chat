@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.9
+
+### Patch Changes
+
+- e34c224: Point repository, support, and documentation links at the new `copilot-chat-userland/orvix` home. The Marketplace extension ID is unchanged.
+
 ## 2.0.8
 
 ### Patch Changes
