@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/grikomsn/orvix-copilot-chat/main/assets/cover.jpg" alt="Orvix and GitHub Copilot" width="960">
+  <img src="https://raw.githubusercontent.com/copilot-chat-userland/orvix/main/assets/cover.jpg" alt="Orvix and GitHub Copilot" width="960">
 </p>
 
 <h1 align="center">Orvix for GitHub Copilot Chat</h1>
@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=grikomsn.orvix-copilot-chat"><img src="https://img.shields.io/visual-studio-marketplace/v/grikomsn.orvix-copilot-chat?style=flat-square&logo=visualstudiocode&label=Marketplace" alt="Visual Studio Marketplace version"></a>
-  <a href="https://github.com/grikomsn/orvix-copilot-chat/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/grikomsn/orvix-copilot-chat/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status"></a>
-  <a href="https://github.com/grikomsn/orvix-copilot-chat/blob/main/LICENSE"><img src="https://img.shields.io/github/license/grikomsn/orvix-copilot-chat?style=flat-square" alt="MIT license"></a>
+  <a href="https://github.com/copilot-chat-userland/orvix/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/copilot-chat-userland/orvix/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status"></a>
+  <a href="https://github.com/copilot-chat-userland/orvix/blob/main/LICENSE"><img src="https://img.shields.io/github/license/copilot-chat-userland/orvix?style=flat-square" alt="MIT license"></a>
 </p>
 
 This extension is a native VS Code `LanguageModelChatProvider`. It validates a project-scoped Orvix API key, discovers the models available to that project, and streams OpenAI-compatible chat completions directly from `https://api.orvix.id/v1` into Copilot Chat.
@@ -55,10 +55,10 @@ Context token counts are estimates. Tool-result text, tool arguments, thinking, 
 ## Related projects
 
 - [CrofAI for GitHub Copilot Chat](https://github.com/grikomsn/crof-copilot-chat)
-- [Grok for GitHub Copilot Chat](https://github.com/grikomsn/grok-copilot-chat)
-- [Codex Bridge for Copilot Chat](https://github.com/grikomsn/openai-oauth-copilot-chat)
-- [Ollama Cloud for GitHub Copilot Chat](https://github.com/grikomsn/ollama-cloud-copilot-chat)
-- [OpenCode for GitHub Copilot Chat](https://github.com/grikomsn/opencode-copilot-chat)
+- [Grok for GitHub Copilot Chat](https://github.com/copilot-chat-userland/grok)
+- [Codex Bridge for Copilot Chat](https://github.com/copilot-chat-userland/codex-bridge)
+- [Ollama Cloud for GitHub Copilot Chat](https://github.com/copilot-chat-userland/ollama-cloud)
+- [OpenCode for GitHub Copilot Chat](https://github.com/copilot-chat-userland/opencode)
 - [Poolside for GitHub Copilot Chat](https://github.com/grikomsn/poolside-copilot-chat)
 
 Unofficial project; not affiliated with Orvix, GitHub, or Microsoft. Orvix and upstream-provider usage limits and charges still apply. Licensed under [MIT](LICENSE).
