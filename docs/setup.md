@@ -171,29 +171,12 @@ back to the bundled table above.
 ## Context window size
 
 Each model entry exposes a Context Window control in the Copilot Chat model
-picker (`src/models/options.ts`). The options are Auto (the default), fixed
-64K, 128K, and 200K tiers that fit below the model's registered input limit,
-and Maximum. Auto and Maximum keep the default behavior.
-
-A specific tier acts as a local upper limit: the selection is stored per model
-by VS Code, never exceeds the model's registered input limit, and when the
-converted messages exceed the selected tier the oldest conversation turns are
-trimmed before the request is built (`src/kit/history-trim.ts`). The
-first message, the current turn, and tool-call/result adjacency are always
-preserved, and models without a fitting tier keep their picker unchanged.
-
-### Context indicator compatibility
-
-Auto uses the model's registered input budget. The context indicator shows that
-input budget plus the response reserve; a numeric context tier replaces only
-the input budget. Auto is stored as `"auto"`, because VS Code interprets numeric
-zero as a zero-token input window. If an existing chat still shows only the
-output limit after upgrading, select Auto again in its Context Window control
-to replace a saved zero selection.
+picker (`src/models/options.ts`): Auto, fixed tiers below the model's input
+limit, and Maximum.
+[Context Window control](https://github.com/copilot-chat-userland/kit/blob/main/docs/context-window.md)
+describes the tiers, how older turns are trimmed, and how the context indicator
+reads the selection.
 
 The response reserve is distinct from the model's maximum output capability.
 Input plus the reserved output equals the shared context window; live positive
 context metadata remains authoritative even when output capability equals it.
-
-Context Window uses the dedicated tokens group so it remains visible beside
-reasoning controls. VS Code renders only one enum property per group.
