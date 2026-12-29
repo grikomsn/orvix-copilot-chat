@@ -37,12 +37,6 @@ This extension is a native VS Code `LanguageModelChatProvider`. It validates a p
 3. Open Copilot Chat, select **Manage Models**, add an **Orvix** provider entry, and enter the key.
 4. Choose any model returned for that Orvix project.
 
-Managed model IDs start with `orvix/` and spend Orvix Credits. Unprefixed IDs use provider credentials configured in Orvix and are billed by that upstream provider. `orvix/auto` lets Orvix route each request to a suitable managed model.
-
-To use more than one project or key, add another **Orvix** entry with a different group name and key. Each entry's credentials and usage are scoped by a one-way fingerprint of its key; model selections are per group and stay stable across rotations. Billing sessions bind to one credential at import time.
-
-This major release uses group-name native entries exclusively. Recreate old entries with the new single-field flow and re-import any billing session. Old entry IDs and unbound sessions are never read or migrated.
-
 Context token counts are estimates. Tool-result text, tool arguments, thinking, and image inputs are included in context budgeting. If the service rejects a full context window, run `/compact` in Copilot Chat, reduce attachments or tool output, or start a new chat.
 
 ## Documentation
